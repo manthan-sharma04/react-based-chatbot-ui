@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>CHATBOT</title>
+  </head>
+  <body>
+    <div class="js-container"></div>
+
+    <script src="https://unpkg.com/supersimpledev/react.js"></script>
+    <script src="https://unpkg.com/supersimpledev/react-dom.js"></script>
+
+    <script src="https://unpkg.com/supersimpledev/babel.js"></script>
+    <script type="text/babel">
+        function ChatInput(){
+            return (
+                <>
+                    <input placeholder="Enter your message" size="50"/>
+                    <button>Send</button>
+                </>
+            );
+
+        function ChatMessage(){
+            <div>
+            Hello CHATBOT
+            </div>
+        }
+        }
+        const div=(
+            <div>
+            <ChatInput/>
+
+            </div>
+        );
+    //   ReactDOM.createRoot(container).render('Welcome to SuperSimpleDev React Course');
+      const container = document.querySelector('.js-container');
+      ReactDOM.createRoot(container).render(div);
+    </script>
+  </body>
+</html>
+
+
+<!-- Elements can be self closed as </>. <input></input>   -> <input/>-->
+<!-- <> </> This is a fragment. Used when you don't want to use a div -->
+ <!-- Functions can be used as a HTML element as well. Like:
+  function Test(a,b){
+    return a+b
+  }
+  
+  {Test} OR
+  <Test/>
+  
+ -->
